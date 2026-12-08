@@ -6,7 +6,7 @@ public class student{
     int no;
     student(){
     
-        name="santhiyasamuvel";
+        name="Johanraj";
         no=2;
         System.out.println("welcome");
     }
