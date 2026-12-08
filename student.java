@@ -1,3 +1,4 @@
+
 import java.util.Scanner;
 
 public class student{
@@ -5,7 +6,7 @@ public class student{
     int no;
     student(){
     
-        name="santhiya";
+        name="santhiyasamuvel";
         no=2;
         System.out.println("welcome");
     }
